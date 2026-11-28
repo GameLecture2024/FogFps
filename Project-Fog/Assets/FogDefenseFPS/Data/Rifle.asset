@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4c1298ebe5b31242956c46673ad20d9, type: 3}
+  m_Name: Rifle
+  m_EditorClassIdentifier: 
+  label: Rifle
+  viewModel: {fileID: 3202703126807471876, guid: a8edb8ac3ce90504dac268d9a5398901, type: 3}
+  magazine: 26
+  damage: 16
+  shotInterval: 0.095
+  reloadSeconds: 1.5
+  equipSeconds: 0.35
+  spread: 0.009
+  blastRadius: 0
+  automatic: 1
